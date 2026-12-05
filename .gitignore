@@ -1,0 +1,28 @@
+# Gradle / Kotlin build output
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Local Android SDK configuration
+local.properties
+
+# IDE metadata
+.idea/
+*.iml
+
+# Android packages and signing material
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Local secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
